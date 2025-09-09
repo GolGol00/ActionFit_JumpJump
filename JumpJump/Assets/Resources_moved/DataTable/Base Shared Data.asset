@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: Base Shared Data
+  m_EditorClassIdentifier: 
+  m_TableCollectionName: Base
+  m_TableCollectionNameGuidString: 3e5bdc542ba91674d9c39a05fc755855
+  m_Entries:
+  - m_Id: 72466481152
+    m_Key: Tutorial_Text_1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 285411295232
+    m_Key: Tutorial_Text_2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 426830643200
+    m_Key: Animal_Turtle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 465288216576
+    m_Key: Animal_PolarBear
+    m_Metadata:
+      m_Items: []
+  - m_Id: 527997255680
+    m_Key: Animal_Mouse
+    m_Metadata:
+      m_Items: []
+  - m_Id: 585396305920
+    m_Key: Animal_Cat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 641193132032
+    m_Key: Animal_SeaLion
+    m_Metadata:
+      m_Items: []
+  - m_Id: 695660363776
+    m_Key: Animal_Elephant
+    m_Metadata:
+      m_Items: []
+  - m_Id: 760609161216
+    m_Key: ScoreText
+    m_Metadata:
+      m_Items: []
+  - m_Id: 216478734794752
+    m_Key: Tutorial_Text_3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 322881361199104
+    m_Key: AppName
+    m_Metadata:
+      m_Items: []
+  - m_Id: 638725135974400
+    m_Key: Option_Menu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 638772640661504
+    m_Key: Option_Music
+    m_Metadata:
+      m_Items: []
+  - m_Id: 638815384813568
+    m_Key: Option_Haptic
+    m_Metadata:
+      m_Items: []
+  - m_Id: 638837350383616
+    m_Key: Option_Effects
+    m_Metadata:
+      m_Items: []
+  - m_Id: 638922192764928
+    m_Key: Restart
+    m_Metadata:
+      m_Items: []
+  - m_Id: 638953633267712
+    m_Key: Play
+    m_Metadata:
+      m_Items: []
+  - m_Id: 638980128686080
+    m_Key: Rate_Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 639031945117696
+    m_Key: Rate_Cofirm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 640229158862848
+    m_Key: Resume
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 3990715969183154576
+  references:
+    version: 2
+    RefIds:
+    - rid: 3990715969183154576
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1756726487375

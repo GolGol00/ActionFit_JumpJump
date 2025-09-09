@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "84129462944",
+    "project_id": "jumpjump-2ca59",
+    "storage_bucket": "jumpjump-2ca59.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:84129462944:android:958a7ea3c7eade3b1067c5",
+        "android_client_info": {
+          "package_name": "com.stormborn.jumpjump"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDoJyvhEN0bVLbdtVMgiLSTEwomMEb1Ls8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

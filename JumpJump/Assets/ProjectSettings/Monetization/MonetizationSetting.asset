@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-7273668365110445464
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0c2114f4d17f44f7a9e788f943c6d907, type: 3}
+  m_Name: AdsSetting
+  m_EditorClassIdentifier: 
+  _appOpenType: 1
+  _interstitialType: 2
+  _rewardedType: 2
+  _bannerType: 2
+  _loadAdsMaxAttempts: 0
+  _initializeTimeOut: 1
+  _delayInvokeDuration: 0.1
+  _interstitialStartDelay: 0
+  _interstitialInterval: 0
+  _autoShowInterstitial: 0
+  _interstitialConditions:
+  - {fileID: 11400000, guid: c1031d2c0406d71439be265c7071bc82, type: 2}
+  _interstitialConditionType: 0
+  _appLovinDefine:
+    _aosInterstitialID: 8210683bb8a66201
+    _iosInterstitialID: 
+    _aosRewardID: fc12f9b6e3ba0a76
+    _iosRewardID: 
+    _aosBannerID: 5f254de33d23755c
+    _iosBannerID: 
+  _adMobDefine:
+    _androidAppOpenID: ca-app-pub-9059121665920646/8726501700
+    _iosAppOpenID: 
+    _appOpenAdInterval: 30
+    _appOpenConditions:
+    - {fileID: 11400000, guid: c137272e8cc9a2e4ba559ec9d195f892, type: 2}
+    _appOpenConditionType: 0
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0e410fc9295f54586b2c18777a51ff35, type: 3}
+  m_Name: MonetizationSetting
+  m_EditorClassIdentifier: 
+  _adsSetting: {fileID: -7273668365110445464}
+  _iapSetting: {fileID: 5664405542568606724}
+  _useNetworkValidate: 1
+  _isActivate: 1
+--- !u!114 &5664405542568606724
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7fb535e5fcf6458b9d6731c7c128a63, type: 3}
+  m_Name: IAPSetting
+  m_EditorClassIdentifier: 
+  _autoInitialize: 0
+  _iapCatalog: []

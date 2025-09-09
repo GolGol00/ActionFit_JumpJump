@@ -1,0 +1,103 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Base_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 3e5bdc542ba91674d9c39a05fc755855, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 72466481152
+    m_Localized: Hi buddy. \nYou have to press it to cross here
+    m_Metadata:
+      m_Items: []
+  - m_Id: 285411295232
+    m_Localized: Press the jump \nat the perfect timing to cross!!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 426830643200
+    m_Localized: Turtle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 465288216576
+    m_Localized: PolarBear
+    m_Metadata:
+      m_Items: []
+  - m_Id: 527997255680
+    m_Localized: Mouse
+    m_Metadata:
+      m_Items: []
+  - m_Id: 585396305920
+    m_Localized: Cat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 641193132032
+    m_Localized: SeaLion
+    m_Metadata:
+      m_Items: []
+  - m_Id: 695660363776
+    m_Localized: Elephant
+    m_Metadata:
+      m_Items: []
+  - m_Id: 760609161216
+    m_Localized: Score
+    m_Metadata:
+      m_Items: []
+  - m_Id: 216478734794752
+    m_Localized: Now it's the beginning. \nLet's continue with the perfect landing!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 322881361199104
+    m_Localized: JumpJump
+    m_Metadata:
+      m_Items: []
+  - m_Id: 638725135974400
+    m_Localized: Menu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 638980128686080
+    m_Localized: 'Rate '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 639031945117696
+    m_Localized: Confirm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 638772640661504
+    m_Localized: Music
+    m_Metadata:
+      m_Items: []
+  - m_Id: 638815384813568
+    m_Localized: Haptic
+    m_Metadata:
+      m_Items: []
+  - m_Id: 638837350383616
+    m_Localized: Effects
+    m_Metadata:
+      m_Items: []
+  - m_Id: 638922192764928
+    m_Localized: Restart
+    m_Metadata:
+      m_Items: []
+  - m_Id: 638953633267712
+    m_Localized: Play
+    m_Metadata:
+      m_Items: []
+  - m_Id: 640229158862848
+    m_Localized: Resume
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

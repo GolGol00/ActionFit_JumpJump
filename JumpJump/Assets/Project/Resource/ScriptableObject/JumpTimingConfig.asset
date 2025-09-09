@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 36b552cb12e0b5c4bb7cc59e9e95f16a, type: 3}
+  m_Name: JumpTimingConfig
+  m_EditorClassIdentifier: 
+  entries:
+  - _distance: 1
+    perfectTime: 0.5
+    tolerance: 0.1
+  - _distance: 2
+    perfectTime: 1
+    tolerance: 0.1
+  - _distance: 3
+    perfectTime: 1.5
+    tolerance: 0.1
+  - _distance: 4
+    perfectTime: 2
+    tolerance: 0.1
+  - _distance: 5
+    perfectTime: 2.5
+    tolerance: 0.1

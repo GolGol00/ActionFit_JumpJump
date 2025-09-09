@@ -1,0 +1,163 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-7922756572817169456
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4d81b398ea8a4ddc90e074d496664d2, type: 3}
+  m_Name: MDeviceSO
+  m_EditorClassIdentifier: 
+  _screenNeverSleep: 1
+  _vSyncCount: 0
+  _targetFrameRate: 60
+  _multiTouchEnabled: 0
+--- !u!114 &-7894541835083298853
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c7783ba2dc6a24eb7a0c491afe0fde2f, type: 3}
+  m_Name: MPreferenceServiceSO
+  m_EditorClassIdentifier: 
+  _setting: {fileID: 11400000, guid: 6c9d2d60183f844cb867cb7b5c76be6e, type: 2}
+--- !u!114 &-5897307756150956893
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee117a1d3a6c14b0299441a138f9720b, type: 3}
+  m_Name: MNetworkSO
+  m_EditorClassIdentifier: 
+--- !u!114 &-4728362886419422187
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f836bf19a19b244d79130f5e9bbf6f18, type: 3}
+  m_Name: MAnalysisSO
+  m_EditorClassIdentifier: 
+  _autoSendADSRevenue: 1
+  _autoSendIAPRevenue: 1
+--- !u!114 &-3941459983527590268
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7c74b25e7ef894fbbb4bf6b8d81380ce, type: 3}
+  m_Name: MProjectWorkflowSO
+  m_EditorClassIdentifier: 
+  _projectWorkflows:
+  - {fileID: 11400000, guid: 63ad691ab8c3ec642b932fc82d0c01bd, type: 2}
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b2307c90ebfcf4d909ced8b7246ae727, type: 3}
+  m_Name: Project Modules
+  m_EditorClassIdentifier: 
+  _description: Input your comment.
+  _projectModules:
+  - {fileID: 6391665505094789638}
+  - {fileID: -3941459983527590268}
+  - {fileID: -7894541835083298853}
+  - {fileID: -7922756572817169456}
+  - {fileID: -5897307756150956893}
+  - {fileID: 1241514471433794043}
+  - {fileID: 205979520099282062}
+  - {fileID: 8844324179573283492}
+  - {fileID: 5772313366262715695}
+  - {fileID: -4728362886419422187}
+--- !u!114 &205979520099282062
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae1b16c8c6eb6429f8f4ee4b2c43b364, type: 3}
+  m_Name: MHapticSO
+  m_EditorClassIdentifier: 
+--- !u!114 &1241514471433794043
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb7ca37750efc4c5a9c6e374e52124ff, type: 3}
+  m_Name: MAudioSO
+  m_EditorClassIdentifier: 
+--- !u!114 &5772313366262715695
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edf1ef03f9549431ca365fa200b00d24, type: 3}
+  m_Name: MMonetizationSO
+  m_EditorClassIdentifier: 
+  _settings: {fileID: 11400000, guid: 3859ea71212669e46a76fdd4a3989ef5, type: 2}
+--- !u!114 &6391665505094789638
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7c41a6a92e5a14009ba1f0355c3da80d, type: 3}
+  m_Name: MInitializerSO
+  m_EditorClassIdentifier: 
+  _initializeScope: {fileID: 2106179612492802469, guid: 0e63e72db724b459aa1d08b3fc5908b7, type: 3}
+  _autoInitialize: 1
+--- !u!114 &8844324179573283492
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 79cd9f18405b74549b24f1a8cadc23be, type: 3}
+  m_Name: MPlatformServiceSO
+  m_EditorClassIdentifier: 
+  _platformServices:
+  - {fileID: 11400000, guid: f9bfbdd41c92cfc4b9a2f5dec6d684e2, type: 2}
+  - {fileID: 11400000, guid: 1ccac850b38c5104e86707eb1a43700b, type: 2}
+  - {fileID: 11400000, guid: b42b4dd93ac5bf947a36bea80a99e42c, type: 2}
+  - {fileID: 11400000, guid: 98df5ca26d383064ba972ba327c79289, type: 2}

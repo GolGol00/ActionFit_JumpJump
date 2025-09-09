@@ -1,0 +1,132 @@
+###### GAME_ANALYTICS PROGUARD #####
+-keep class  com.gameanalytics.sdk { *; }
+-keep class  com.gameanalytics.sdk.** { *; }
+-keep class  com.gameanalytics.sdk.GAPlatform { *; }
+-keep class  com.gameanalytics.sdk.GAPlatform.** { *; }
+-keep class android.net.ConnectivityManager.** { *; }
+-keep class com.google.android.instantapps.InstantApps { *; }
+-keepclassmembers class com.google.android.instantapps.InstantApps{*; }
+
+##### SINGULAR PROGUARD #####
+-keep class com.singular.sdk.** { *; }
+-keep public class com.android.installreferrer.** { *; }
+-keep public class com.singular.unitybridge.** { *; }
+
+###### AD_MOB PROGUARD ######
+## Admob Alone
+-keepclassmembers class fqcn.of.javascript.interface.for.webview { public *; }
+-keep class com.google.unity.ads.** { *; }
+-keep class com.google.unity.ump.** { *; }
+-keep class com.google.unity.ads.nativead.** { *; }
+-keep public class com.google.android.gms.ads.**{ public *; }
+-keep public class com.google.ads.**{ public *;}
+-keepattributes *Annotation*
+-dontobfuscate
+
+## Admob + Firebase
+-keep public class com.google.firebase.analytics.FirebaseAnalytics { public *; }
+-keep public class com.google.android.gms.measurement.AppMeasurement { public *; }
+
+###### UNITY_ADS PROGUARD #####
+-keepattributes JavascriptInterface
+-keep class android.webkit.JavascriptInterface { *; }
+-keep class com.unity3d.ads.** { *; }
+-keep class com.unity3d.services.** { *; }
+-keep class com.google.android.gms.ads.initialization.** { *; }
+-keep class com.google.android.gms.ads.MobileAds { *; }
+-dontwarn com.google.ads.mediation.admob.*
+-dontwarn com.google.android.gms.ads.**
+-keepclassmembers class fqcn.of.javascript.interface.for.webview { public *; }
+-keepattributes SourceFile,LineNumberTable
+-renamesourcefileattribute SourceFile
+
+##### ADINMO PROGUARD #####
+-keep class com.adinmo.** { *; }
+-keepclassmembers class com.adinmo.** { *; }
+-keep class com.adinmo.webview.AdinmoWebUtils { *; }
+-keepclasseswithmembernames class * { native <methods>; }
+-keepattributes *Annotation*
+-keepclassmembers class * { @android.webkit.JavascriptInterface <methods>; }
+-keepclassmembers class * { @com.adinmo.annotation.* <methods>; }
+-keep interface com.adinmo.** { *; }
+-keepattributes Signature
+-keepattributes *Annotation*
+-keepattributes EnclosingMethod
+-keepattributes InnerClasses
+-keep class com.adinmo.BuildConfig { *; }
+-keep class android.support.v4.** { *; }
+-keep interface android.support.v4.** { *; }
+
+##### FIREBASE PROGUARD #####
+-keep class com.google.firebase.** { *; }
+-keep class com.google.android.gms.measurement.** { *; }
+-keepclassmembers class **.R$* { public static <fields>; }
+-keep class com.android.billingclient.** { *; }
+-keep class com.android.vending.billing.** { *; }
+
+##### FACE_BOOK PROGUARD #####
+-keepclassmembers class fqcn.of.javascript.interface.for.webview { public *; }
+-keep class com.facebook.unity.** { *; }
+-keep class com.facebook.internal.** { *; }
+
+##### GOOGLE PLAY GAMES SERVICES PROGUARD #####
+-keep class com.google.android.gms.games.PlayGames { *; }
+-keep class com.google.android.gms.games.leaderboard.** { *; }
+-keep class com.google.android.gms.games.snapshot.** { *; }
+-keep class com.google.android.gms.games.achievement.** { *; }
+-keep class com.google.android.gms.games.event.** { *; }
+-keep class com.google.android.gms.games.stats.** { *; }
+-keep class com.google.android.gms.games.video.** { *; }
+-keep class com.google.android.gms.games.* { *; }
+-keep class com.google.android.gms.common.api.ResultCallback { *; }
+-keep class com.google.android.gms.signin.** { *; }
+-keep class com.google.android.gms.dynamic.** { *; }
+-keep class com.google.android.gms.dynamite.** { *; }
+-keep class com.google.android.gms.tasks.** { *; }
+-keep class com.google.android.gms.security.** { *; }
+-keep class com.google.android.gms.base.** { *; }
+-keep class com.google.android.gms.actions.** { *; }
+-keep class com.google.games.bridge.** { *; }
+-keep class com.google.android.gms.common.ConnectionResult { *; }
+-keep class com.google.android.gms.common.GooglePlayServicesUtil { *; }
+-keep class com.google.android.gms.common.api.** { *; }
+-keep class com.google.android.gms.common.data.DataBufferUtils { *; }
+-keep class com.google.android.gms.games.quest.** { *; }
+-keep class com.google.android.gms.nearby.** { *; }
+-keep class com.google.android.play.core.review.** { *; }
+-keep class com.google.android.play.review.** { *; }
+
+#### GPGS BRIDGE PROGUARD #####
+-keep class com.google.games.bridge.** { *; }
+-keep class com.google.android.gms.games.** { *; }
+-keep class com.google.android.gms.auth.** { *; }
+-keep class com.google.games.bridge.HelperFragment { *; }
+-keep class com.google.games.bridge.HelperFragment$* { *; }
+-keep class com.unity3d.** { *; }
+-keep class org.fmod.** { *; }
+-keepclasseswithmembernames class * {
+    native <methods>;
+}
+
+##### PANGLE #####
+-keep class com.bytedance.sdk.** { *; }
+
+##### GADSME #####
+-keep class com.gadsme.** { *; }
+
+##### HUAWEI #####
+
+# https://developer.huawei.com/consumer/en/doc/development/HMSCore-Guides-V5/config-obfuscation-scripts-0000001050185371-V5
+-ignorewarnings
+-keepattributes *Annotation*
+-keepattributes Exceptions
+-keepattributes InnerClasses
+-keepattributes Signature
+-keepattributes SourceFile,LineNumberTable
+-keep class com.hianalytics.android.**{*;}
+-keep class com.huawei.updatesdk.**{*;}
+-keep class com.huawei.hms.**{*;}
+
+# https://developer.huawei.com/consumer/en/doc/development/HMSCore-Guides/identifier-service-config-obfuscation-scripts-0000001055860586
+-keep class com.huawei.hms.ads.** { *; }
+-keep interface com.huawei.hms.ads.** { *; }

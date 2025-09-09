@@ -1,0 +1,22 @@
+{
+  "name": "com.actionfit.projectcore",
+  "version": "1.0.0",
+  "displayName": "Unity Project Core",
+  "description": "",
+  "unity": "6000.0",
+  "author": {
+    "name": "ActionFit-HS",
+    "email": "huisung@actionfit.kr",
+    "url": "https://github.com/HuiSungz"
+  },
+  "keywords": [
+    "actionfit",
+    "framework",
+    "module",
+    "projecter",
+    "project",
+    "project-Core",
+    "unity"
+  ],
+  "_fingerprint": "2df6ef6260a810149c92d680d1fbe47a57895d61"
+}

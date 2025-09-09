@@ -1,0 +1,95 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b42b2bcf903515a40b47d85a7b27668f, type: 3}
+  m_Name: SpawnDifficultyConfig
+  m_EditorClassIdentifier: 
+  brackets:
+  - minScore: 0
+    maxScoreExclusive: 100
+    allowedSize: {x: 2, y: 4}
+    allowedDistance: {x: 1, y: 3}
+    sizeProbs:
+    - 0
+    - 0.333
+    - 0.333
+    - 0.333
+    - 0
+    distanceProbs:
+    - 0.333
+    - 0.333
+    - 0.333
+    - 0
+    - 0
+  - minScore: 101
+    maxScoreExclusive: 500
+    allowedSize: {x: 2, y: 5}
+    allowedDistance: {x: 1, y: 4}
+    sizeProbs:
+    - 0
+    - 0.25
+    - 0.25
+    - 0.25
+    - 0.25
+    distanceProbs:
+    - 0.25
+    - 0.25
+    - 0.25
+    - 0.25
+    - 0
+  - minScore: 501
+    maxScoreExclusive: 1000
+    allowedSize: {x: 1, y: 5}
+    allowedDistance: {x: 1, y: 5}
+    sizeProbs:
+    - 0.2
+    - 0.2
+    - 0.2
+    - 0.2
+    - 0.2
+    distanceProbs:
+    - 0.1
+    - 0.25
+    - 0.3
+    - 0.25
+    - 0.1
+  - minScore: 1001
+    maxScoreExclusive: 5000
+    allowedSize: {x: 1, y: 5}
+    allowedDistance: {x: 1, y: 5}
+    sizeProbs:
+    - 0.25
+    - 0.25
+    - 0.2
+    - 0.2
+    - 0.1
+    distanceProbs:
+    - 0.15
+    - 0.233
+    - 0.233
+    - 0.233
+    - 0.15
+  - minScore: 5001
+    maxScoreExclusive: 100000
+    allowedSize: {x: 1, y: 5}
+    allowedDistance: {x: 1, y: 5}
+    sizeProbs:
+    - 0.3
+    - 0.3
+    - 0.2
+    - 0.15
+    - 0.5
+    distanceProbs:
+    - 0.2
+    - 0.2
+    - 0.2
+    - 0.2
+    - 0.2
